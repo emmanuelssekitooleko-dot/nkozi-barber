@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nkozi Barbers | Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <h1>Nkozi Barbers</h1>
+
+    <p>Book Your Appointment Online</p>
+
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="booking.html">Booking</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+    <h2>Appointment Booking</h2>
+
+    <div class="booking-form">
+
+        <label for="customerName">
+            Customer Name
+        </label>
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter Your Name">
+
+        <label for="appointmentTime">
+            Select Appointment Time
+        </label>
+
+        <select id="appointmentTime">
+
+            <option value="">
+                Choose Time
+            </option>
+
+        </select>
+
+        <button onclick="bookAppointment()">
+            Book Appointment
+        </button>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Available Appointment Times</h2>
+
+    <ul id="availableTimes"></ul>
+
+</section>
+
+<section>
+
+    <h2>Booked Appointments</h2>
+
+    <ul id="bookedTimes"></ul>
+
+</section>
+
+<section>
+
+    <h2>Select Products</h2>
+
+    <label for="productSelect">
+        Choose Service
+    </label>
+
+    <select id="productSelect">
+
+        <option value="">
+            Select Service
+        </option>
+
+        <option value="Hair Cut">
+            Hair Cut
+        </option>
+
+        <option value="Beard Trim">
+            Beard Trim
+        </option>
+
+        <option value="Shaving">
+            Shaving
+        </option>
+
+    </select>
+
+    <button onclick="addProduct()">
+        Add Service
+    </button>
+
+    <ul id="productQueue"></ul>
+
+</section>
+
+<section>
+
+    <h2>Service Price Calculator</h2>
+
+    <select id="serviceType">
+
+        <option value="">
+            Choose Service
+        </option>
+
+        <option value="Hair Cut">
+            Hair Cut
+        </option>
+
+        <option value="Beard Trim">
+            Beard Trim
+        </option>
+
+        <option value="Shaving">
+            Shaving
+        </option>
+
+    </select>
+
+    <button onclick="calculatePrice()">
+        Calculate Price
+    </button>
+
+    <p id="priceResult"></p>
+
+</section>
+
+<section>
+
+    <h2>Why Book Online?</h2>
+
+    <ul>
+        <li>Reserve your preferred appointment time.</li>
+        <li>Avoid long waiting lines.</li>
+        <li>Quick and convenient booking.</li>
+        <li>Easy service selection.</li>
+    </ul>
+
+</section>
+
+<footer>
+
+    <h3>Student Information</h3>
+
+    <p>Name: Your Name</p>
+
+    <p>Registration Number: Your Registration Number</p>
+
+    <p>&copy; 2026 Nkozi Barbers</p>
+
+</footer>
+
+<script src="javascript.js"></script>
+
+</body>
+</html>
